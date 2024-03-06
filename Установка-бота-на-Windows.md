@@ -49,7 +49,7 @@
 
 
 ## шаг 9
-Создаём файл .env
+Создаём файл .env для настроек ([смотри пример настроек](https://github.com/epsilion-war-mmorpg/epsilion_wars_mmorpg_automation/blob/master/.env.example))
 
 Перемещаем этот файл в папку с ботом bot_first
 
