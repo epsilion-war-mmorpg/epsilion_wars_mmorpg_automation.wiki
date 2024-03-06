@@ -7,9 +7,10 @@
 
 
 ## шаг 2
-Устанавливаем в нашу консоль pip
+Устанавливаем в нашу консоль pip и poetry
 
 Вводим в консоль команду `py -m ensurepip --upgrade`
+И потом `(Invoke-WebRequest -Uri https://install.python-poetry.org -UseBasicParsing).Content | py -`
 
 
 ## шаг 3
