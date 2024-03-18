@@ -10,7 +10,7 @@
 Устанавливаем в нашу консоль pip и poetry
 
 Вводим в консоль команду `py -m ensurepip --upgrade`
-И потом `(Invoke-WebRequest -Uri https://install.python-poetry.org -UseBasicParsing).Content | py -`
+И потом `powershell -Command "(Invoke-WebRequest -Uri https://install.python-poetry.org -UseBasicParsing).Content | python -"`
 (Если вызвало ошибку попробуйте вместо предыдущей  `py -m poetry install`  )
 
 
