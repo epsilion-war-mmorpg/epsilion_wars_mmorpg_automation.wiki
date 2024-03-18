@@ -11,6 +11,7 @@
 
 Вводим в консоль команду `py -m ensurepip --upgrade`
 И потом `(Invoke-WebRequest -Uri https://install.python-poetry.org -UseBasicParsing).Content | py -`
+(Если вызвало ошибку попробуйте вместо предыдущей  py -m poetry install  )
 
 
 ## шаг 3
